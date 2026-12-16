@@ -9,52 +9,180 @@ title: SailorMars — Terms of Service
 **Last updated:** 16 December 2026
 
 ## 1. About SailorMars
-SailorMars (“the Bot”) is a Discord application operated by **Nico Willem** (“we”, “us” or “the operator”). The Bot provides server features including welcome messages, role-management commands, announcements, scheduled announcements, giveaways and server statistics.
 
-These Terms apply when you use the Bot. Discord’s Terms of Service, Community Guidelines and applicable developer policies also apply.
+SailorMars ("the Bot") is a Discord application operated by **Nico Willem** ("we", "us" or "the operator").
 
-## 2. Features
-- **Welcome messages:** posts a configured welcome message when a member joins.
-- **Role management:** lets authorised server staff add or remove roles, subject to Discord permissions and role hierarchy.
-- **Announcements:** lets authorised staff publish announcements immediately or schedule them.
-- **Giveaways:** lets authorised staff create a giveaway with a title, description, optional image, entry period and winner count. Members enter using the entry button. The Bot selects winners randomly from recorded entries and posts the result.
-- **Server statistics:** displays available server information such as member count, channels, roles, boosts, server creation date and Bot latency.
+The Bot provides server-management and community features, including:
 
-Features may change, be interrupted or be discontinued. Scheduled messages and giveaway completion depend on the Bot being online and having the required Discord permissions.
+- Welcome messages.
+- Role management.
+- Immediate and scheduled announcements.
+- Giveaways and winner selection.
+- Server statistics.
+- Automatic Booster role management.
+- Booster announcements.
+- Hourly operational status messages.
 
-## 3. Acceptable use
-You must use the Bot lawfully and follow Discord’s rules. Do not exploit bugs, disrupt the Bot, interfere with other users, or use the Bot to harass, deceive or unlawfully collect information.
+These Terms govern your use of SailorMars.
 
-Server owners and administrators are responsible for configuring permissions, deciding who may use administrative commands, and ensuring their use of the Bot is appropriate.
+By interacting with the Bot, you agree to these Terms. Discord's Terms of Service, Community Guidelines and applicable developer policies also apply.
 
-## 4. Giveaways
-The server staff member who creates a giveaway is responsible for describing the prize, eligibility requirements, deadline and any additional rules. Unless the giveaway post says otherwise, entries are submitted using the Bot’s entry button and winners are selected randomly from recorded entries.
+## 2. Bot Features
 
-The Bot records Discord user IDs to prevent duplicate entries. Users who leave the server or whose membership cannot be verified may not be eligible for selection. The Bot operator does not provide prizes or guarantee prize delivery. Prize and eligibility disputes should be directed to the server staff running the giveaway.
+### 2.1 Welcome Messages
 
-Giveaways must comply with applicable law and Discord policies. The giveaway organiser is responsible for checking the rules that apply to their giveaway.
+SailorMars may automatically send a welcome message when a member joins a server where the welcome feature is configured.
 
-## 5. Availability and changes
-The Bot is provided on an “as available” basis. We do not guarantee uninterrupted service, error-free operation, successful delivery of every scheduled announcement, or completion at an exact second. Hosting problems, Discord outages, permission changes and maintenance may affect availability.
+### 2.2 Role Management
 
-We may update these Terms or change, suspend or discontinue features. The date above indicates when these Terms were last updated.
+Authorised server staff may use the Bot to add or remove roles from members.
 
-## 6. Disclaimers and liability
-To the extent permitted by applicable law, the Bot is provided without a guarantee that it will be uninterrupted, error-free, secure or suitable for every purpose. Nothing in these Terms excludes liability or rights that cannot legally be excluded.
+Role management is subject to Discord permissions, the Bot's permissions and Discord's role hierarchy.
 
-Server owners and staff remain responsible for their server settings, permissions, announcements, role decisions and giveaway arrangements.
+The Bot may be unable to assign or remove certain roles if its permissions are insufficient.
 
-## 7. Suspension or termination
-We may restrict or discontinue access to the Bot where reasonably necessary to protect the Bot, users, servers or Discord platform, or where these Terms or applicable rules are breached. A server administrator can remove the Bot from their server at any time.
+### 2.3 Announcements
+
+Authorised server staff may use SailorMars to publish announcements immediately or schedule announcements for a later time.
+
+Scheduled announcements depend on the Bot remaining online and having permission to access the destination channel.
+
+### 2.4 Giveaways
+
+Authorised server staff may create giveaways containing a title, description, optional image, entry period and winner count.
+
+Members may enter through the giveaway entry button.
+
+At the end of the giveaway, the Bot selects winners randomly from recorded entries and publishes the results.
+
+The Bot may exclude users who have left the server or whose membership can no longer be verified.
+
+### 2.5 Server Statistics
+
+The Bot may display available server information, including:
+
+- Total member count.
+- Number of channels and categories.
+- Number of roles.
+- Server boosts and boost level.
+- Server owner.
+- Server creation date.
+- Bot latency.
+
+### 2.6 Booster Role Management
+
+SailorMars may automatically detect when a member starts boosting a server.
+
+When a boost is detected, the Bot may:
+
+- Assign the configured special Booster role.
+- Publish a booster announcement in the configured channel.
+- Record the member's Discord user ID and boost timestamp.
+
+When a member stops boosting, the Bot may remove their Booster role and update its stored booster records.
+
+The Bot also performs an hourly verification of the ten most recently recorded boosters. If an eligible booster is missing the configured Booster role, the Bot may attempt to restore it.
+
+These functions depend on Discord events, permissions, the Bot's availability and accurate membership information.
+
+### 2.7 Hourly Operational Status
+
+SailorMars may periodically publish an automated status message in a configured channel.
+
+These messages indicate that the Bot is running and may include technical information such as its current Discord connection latency.
+
+A successful status message does not guarantee that every Bot feature is functioning perfectly.
+
+## 3. Acceptable Use
+
+Users must use SailorMars lawfully and in accordance with Discord's rules.
+
+Users must not:
+
+- Exploit bugs or vulnerabilities in the Bot.
+- Attempt to disrupt or damage the Bot.
+- Interfere with another user's access to the Bot.
+- Use the Bot to harass, deceive or unlawfully collect information about others.
+- Use Bot functionality for unlawful activities.
+
+Server owners and administrators are responsible for configuring permissions, managing access to administrative commands and ensuring their use of the Bot is appropriate.
+
+## 4. Giveaways and Prizes
+
+The server staff member who creates a giveaway is responsible for clearly describing:
+
+- The prize.
+- Eligibility requirements.
+- Entry deadline.
+- Number of winners.
+- Any additional giveaway conditions.
+
+Unless otherwise stated in the giveaway announcement, winners are selected randomly from recorded entries.
+
+SailorMars records Discord user IDs to prevent duplicate entries and manage participation.
+
+The Bot operator does not supply prizes, guarantee prize delivery or act as the organiser of giveaways created by server staff.
+
+Prize disputes and eligibility questions should be directed to the staff responsible for the giveaway.
+
+Giveaway organisers are responsible for ensuring their giveaways comply with applicable laws and Discord policies.
+
+## 5. Availability and Changes
+
+SailorMars is provided on an "as available" basis.
+
+We do not guarantee:
+
+- Uninterrupted Bot operation.
+- Error-free commands.
+- Successful delivery of every scheduled announcement.
+- Successful processing of every boost event.
+- Giveaway completion at an exact second.
+- Continuous availability of every feature.
+
+Hosting problems, Discord outages, permission changes, maintenance and other technical issues may affect the Bot.
+
+We may modify, suspend or discontinue features when necessary.
+
+## 6. Disclaimers and Liability
+
+To the extent permitted by applicable law, SailorMars is provided without guarantees that it will be uninterrupted, error-free, secure or suitable for every purpose.
+
+Server owners and administrators remain responsible for their server settings, permissions, announcements, role decisions and giveaway arrangements.
+
+Nothing in these Terms excludes liability or consumer rights that cannot legally be excluded.
+
+## 7. Suspension or Termination
+
+We may restrict or discontinue access to SailorMars where reasonably necessary to protect the Bot, users, servers or Discord platform, or where these Terms or applicable rules are breached.
+
+A server administrator may remove SailorMars from their server at any time.
 
 ## 8. Privacy
-Our collection and use of information is explained in the [SailorMars Privacy Policy](PRIVACY_POLICY_URL).
 
-## 9. Governing law
-These Terms are subject to applicable law. If the operator is based in South Africa, relevant South African laws may apply, including consumer-protection and privacy legislation. Nothing here removes rights that cannot legally be excluded.
+Information collected and processed by SailorMars is explained in our Privacy Policy.
+
+Please review the policy here:
+
+**PRIVACY_POLICY_URL**
+
+The Privacy Policy explains the information processed by the Bot, how it is used, how it is stored and how users can submit privacy requests.
+
+## 9. Governing Law
+
+These Terms are subject to applicable law.
+
+Where applicable, South African legislation, including relevant consumer-protection and privacy legislation, may apply.
+
+Nothing in these Terms removes rights that cannot legally be excluded.
 
 ## 10. Contact
-Questions about these Terms: **nicoezz2000@gmail.com**.
+
+For questions regarding these Terms or SailorMars, contact:
+
+**Nico Willem**  
+**Email:** nicoezz2000@gmail.com
 
 ---
+
 SailorMars is an independent third-party Discord application and is not affiliated with or endorsed by Discord Inc. Discord is a trademark of Discord Inc.
