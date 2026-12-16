@@ -8,53 +8,123 @@ title: SailorMars — Privacy Policy
 **Effective date:** 16 December 2026  
 **Last updated:** 16 December 2026
 
-
 ## 1. Who operates the Bot
-SailorMars (“the Bot”) is operated by **Nico Willem** (“we”, “us” or “the operator”). For privacy questions or requests, contact **nicoezz2000@gmail.com**.
+
+SailorMars ("the Bot") is a Discord application operated by **Nico Willem** ("we", "us" or "the operator").
+
+For privacy questions, data access requests or deletion requests, contact:
+
+**Email:** nicoezz2000@gmail.com
 
 ## 2. Information the Bot processes
-Depending on which features a server uses, the Bot may process:
 
-- **Discord IDs:** server, channel, message, role and user IDs, used to identify the relevant Discord objects and carry out commands.
-- **Giveaway data:** title, description, end time, winner count, related server/channel/message IDs and the Discord user IDs of entrants. The Bot may check whether a participant is still a member and use their current display name or avatar in a winner announcement.
-- **Scheduled announcements:** announcement text, destination channel ID and scheduled date/time, stored while the announcement is pending.
-- **Server information:** information Discord makes available for server statistics, such as member count, channel and role totals, boost information, creation date and server icon.
-- **Images:** an image an administrator attaches to a giveaway may be displayed in the giveaway post. A winner’s Discord avatar may be retrieved for a winner announcement graphic.
-- **Operational information:** interaction data needed to respond to commands and technical information needed to diagnose errors.
+Depending on the features used by a Discord server, SailorMars may process the following information:
 
-The Bot is not designed to collect passwords, payment-card details, government identity numbers, private messages or ordinary server conversation histories.
+- **Discord identifiers:** Server IDs, channel IDs, message IDs, role IDs and user IDs. These identify the relevant Discord objects and allow the Bot to perform its functions.
+- **Giveaway information:** Giveaway titles, descriptions, end dates, winner counts, related server/channel/message IDs and the Discord user IDs of participants. The Bot uses this information to record entries, prevent duplicate entries and select winners.
+- **Scheduled announcements:** Announcement text, destination channel IDs and scheduled dates and times. This information is stored while announcements are waiting to be sent.
+- **Server information:** Member counts, channel and role totals, boost information, server creation dates and server icons, where made available by Discord.
+- **Booster information:** Discord user IDs and boost timestamps for members who boost a server. The Bot uses Discord's available membership information to detect when a member starts or stops boosting and to manage the associated Booster role.
+- **Role-management information:** User IDs, role IDs and server IDs involved when authorised staff use commands to add or remove roles.
+- **Images and avatars:** Images attached by administrators to giveaways may be displayed in giveaway announcements. Discord profile avatars may be retrieved to create winner announcement graphics or booster announcements.
+- **Operational information:** Interaction information and technical information required to respond to commands, monitor the Bot's operation and diagnose errors.
+
+The Bot is not designed to collect passwords, payment card details, government identity numbers, private messages or the contents of ordinary server conversations.
 
 ## 3. How information is used
-Information is used to provide welcome messages, role commands, announcements and scheduled announcements; record giveaway entries and prevent duplicate entries; select and announce winners; display requested server statistics; and maintain, secure and troubleshoot the Bot.
+
+Information processed by SailorMars is used to:
+
+- Send welcome messages when members join a server.
+- Allow authorised staff to add and remove server roles.
+- Publish immediate and scheduled announcements.
+- Create giveaways, record entries, prevent duplicate entries and select winners.
+- Generate giveaway winner announcements and graphics.
+- Detect when members start or stop boosting a server.
+- Assign the special Booster role to eligible members and remove it when they stop boosting.
+- Publish booster announcements in the configured channel.
+- Check the ten most recently recorded boosters during the hourly verification process and restore missing Booster roles where appropriate.
+- Send hourly operational status messages confirming that the Bot is running.
+- Display server statistics when requested.
+- Maintain, secure, troubleshoot and improve the Bot.
 
 ## 4. Storage and retention
-The current implementation uses a local SQLite database file named `database.db` for giveaway records, giveaway entries and scheduled announcements. The database is stored in the Bot operator’s hosting environment. Access should be limited to authorised operators.
 
-Scheduled announcement records are removed after processing. Giveaway records and entrant user IDs may remain after a giveaway ends unless the operator deletes them or changes the retention implementation. The Bot does not currently promise automatic deletion of all historical giveaway records after a fixed period.
+SailorMars currently uses a SQLite database file named `database.db` to store information required for its functions.
 
-Information held temporarily in memory is generally kept only as long as needed to operate the Bot. Discord may separately retain messages, images and account information under Discord’s own policies.
+This may include:
+
+- Giveaway records and giveaway participant IDs.
+- Scheduled announcement text, destination channel IDs and scheduled times.
+- Recent booster user IDs and their recorded boost timestamps.
+
+The database is stored in the Bot operator's hosting environment. Access should be restricted to authorised operators.
+
+Scheduled announcement records are removed after processing.
+
+Giveaway records and participant IDs may remain after a giveaway ends unless manually deleted or removed through a future retention update.
+
+Booster records are updated when a member starts boosting and removed when the Bot detects that the member has stopped boosting. The hourly verification process checks the ten most recently recorded boosters for each server. Older records may remain in the database until they are removed.
+
+Information held temporarily in memory is generally retained only as long as necessary to operate the Bot.
+
+Discord may separately retain messages, images, account information and other information under its own policies.
 
 ## 5. Sharing and third parties
-We do not sell personal information. The Bot uses Discord to deliver messages, embeds, attachments and interaction responses. Discord processes information under its own [Privacy Policy](https://discord.com/privacy).
 
-The Bot’s hosting provider may store or process application and database data to host the service. The operator should review that provider’s privacy and security practices. We do not intentionally share Bot database information with unrelated third parties, except where required by law or necessary to operate, secure or support the Bot.
+We do not sell personal information.
+
+SailorMars operates through Discord and uses Discord's platform to deliver messages, embeds, attachments, interaction responses and other Bot functionality.
+
+Discord processes information under its own Privacy Policy:
+
+https://discord.com/privacy
+
+The Bot's hosting provider may store or process application and database information as necessary to host the service.
+
+We do not intentionally share information stored by the Bot with unrelated third parties, except where required by law or reasonably necessary to operate, secure or support the Bot.
 
 ## 6. Your choices and privacy requests
-You can stop using the Bot and ask a server administrator to remove it from a server. You may request access to, correction of or deletion of information processed by the Bot by emailing **[CONTACT EMAIL]**. Include enough information to identify the relevant server and data, but do not send passwords or sensitive identity documents.
 
-Some information may need to be retained temporarily for security, dispute handling or legal obligations. Requests will be considered under applicable law, including South Africa’s Protection of Personal Information Act (POPIA), where it applies.
+Users may stop interacting with SailorMars or ask a server administrator to remove the Bot from their server.
+
+Users may request access to, correction of or deletion of information processed by the Bot by contacting:
+
+**nicoezz2000@gmail.com**
+
+Please provide enough information to identify the relevant server and data. Do not send passwords or sensitive identity documents.
+
+Some information may need to be retained temporarily for security, dispute handling or legal obligations.
+
+Requests will be considered under applicable privacy legislation, including South Africa's Protection of Personal Information Act (POPIA), where applicable.
 
 ## 7. Security
-We take reasonable steps appropriate to the Bot’s operation to protect stored information, but no online service can be guaranteed completely secure. The operator should keep the Discord bot token secret, restrict access to the hosting environment and database, and maintain appropriate software updates and backups.
+
+We take reasonable steps appropriate to the operation of the Bot to protect stored information.
+
+However, no online service or storage system can be guaranteed completely secure.
+
+The Bot operator should keep the Discord bot token confidential, restrict access to the hosting environment and database, and maintain appropriate software updates and backups.
 
 ## 8. Children and age requirements
-The Bot is a Discord application. Users must meet the minimum age requirements that apply to Discord in their location and comply with Discord’s Terms of Service. The Bot does not intentionally request information beyond what is needed for its features.
 
-## 9. Changes
-We may update this Privacy Policy when the Bot’s features, data practices or legal requirements change. The date above indicates when it was last updated.
+SailorMars is a Discord application. Users must meet the minimum age requirements applicable to Discord in their location and comply with Discord's Terms of Service.
+
+The Bot does not intentionally request information beyond what is necessary to provide its features.
+
+## 9. Changes to this Privacy Policy
+
+This Privacy Policy may be updated when SailorMars introduces new features, changes its data practices or needs to reflect applicable legal requirements.
+
+The last updated date at the top of this document will indicate when changes were made.
 
 ## 10. Contact
-For privacy questions, access requests or deletion requests: **nicoezz2000@gmail.com**.
+
+For privacy questions, access requests or deletion requests, contact:
+
+**Nico Willem**  
+**Email:** nicoezz2000@gmail.com
 
 ---
+
 SailorMars is an independent third-party Discord application and is not affiliated with or endorsed by Discord Inc. Discord is a trademark of Discord Inc.
