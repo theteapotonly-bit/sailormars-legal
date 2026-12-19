@@ -6,7 +6,7 @@ title: SailorMars — Terms of Service
 # SailorMars — Terms of Service
 
 **Effective date:** 16 December 2026  
-**Last updated:** 16 December 2026
+**Last updated:** 19 December 2026
 
 ## 1. About SailorMars
 
@@ -20,7 +20,9 @@ The Bot provides server-management and community features, including:
 - Giveaways and winner selection.
 - Server statistics.
 - Automatic Booster role management.
-- Booster announcements.
+- Booster announcements and audits.
+- Invite tracking and invite reward management.
+- Contributor recognition.
 - Hourly operational status messages.
 
 These Terms govern your use of SailorMars.
@@ -69,7 +71,7 @@ The Bot may display available server information, including:
 - Server creation date.
 - Bot latency.
 
-### 2.6 Booster Role Management
+### 2.6 Booster Role Management and Audits
 
 SailorMars may automatically detect when a member starts boosting a server.
 
@@ -83,9 +85,41 @@ When a member stops boosting, the Bot may remove their Booster role and update i
 
 The Bot also performs an hourly verification of the ten most recently recorded boosters. If an eligible booster is missing the configured Booster role, the Bot may attempt to restore it.
 
+Authorised staff may also perform booster audits. These audits use current Discord membership and boost information to identify eligible members and check whether the configured Booster role has been assigned.
+
+Booster audits do not necessarily provide a complete historical record of every person who has ever boosted a server.
+
 These functions depend on Discord events, permissions, the Bot's availability and accurate membership information.
 
-### 2.7 Hourly Operational Status
+### 2.7 Invite Tracking and Rewards
+
+SailorMars may read messages posted by a configured invite-tracking Bot in a designated server channel.
+
+The information may include inviter Discord user IDs and invite counts.
+
+When the configured invite threshold is reached, SailorMars may assign the corresponding invite reward role to the eligible member.
+
+Authorised staff may use invite audit functionality to review historical invite-tracking messages, identify eligible members and assign missing reward roles.
+
+Invite rewards depend on the accuracy of the invite-tracking Bot, the availability of historical messages, the configured threshold and the permissions available to SailorMars.
+
+SailorMars does not guarantee that every invite will be recorded or that every invite reward will be assigned successfully.
+
+### 2.8 Contributor Recognition
+
+Authorised staff may use contributor recognition commands or message context-menu functionality to recognise members who have contributed to the server.
+
+This functionality may:
+
+- Assign a configured contributor role.
+- Send a recognition message to the member through Discord direct messages.
+- Display an optional recognition image.
+
+Recognition depends on staff decisions, role configuration, Discord permissions and whether the recipient can receive direct messages.
+
+The Bot does not guarantee that every recognition message will be delivered.
+
+### 2.9 Hourly Operational Status
 
 SailorMars may periodically publish an automated status message in a configured channel.
 
@@ -104,8 +138,15 @@ Users must not:
 - Interfere with another user's access to the Bot.
 - Use the Bot to harass, deceive or unlawfully collect information about others.
 - Use Bot functionality for unlawful activities.
+- Abuse invite rewards, giveaways or automated role assignment systems.
 
 Server owners and administrators are responsible for configuring permissions, managing access to administrative commands and ensuring their use of the Bot is appropriate.
+
+### 3.1 Administrative Responsibility
+
+Authorised staff are responsible for ensuring that role assignments, contributor recognition, invite rewards and booster audits are performed fairly and in accordance with their server rules.
+
+The Bot provides automated tools and does not independently determine whether a member deserves recognition or a particular server role beyond the configured criteria.
 
 ## 4. Giveaways and Prizes
 
@@ -137,6 +178,9 @@ We do not guarantee:
 - Error-free commands.
 - Successful delivery of every scheduled announcement.
 - Successful processing of every boost event.
+- Successful processing of every invite event.
+- Accurate or complete historical invite and booster audit results.
+- Delivery of every contributor recognition message.
 - Giveaway completion at an exact second.
 - Continuous availability of every feature.
 
@@ -148,7 +192,7 @@ We may modify, suspend or discontinue features when necessary.
 
 To the extent permitted by applicable law, SailorMars is provided without guarantees that it will be uninterrupted, error-free, secure or suitable for every purpose.
 
-Server owners and administrators remain responsible for their server settings, permissions, announcements, role decisions and giveaway arrangements.
+Server owners and administrators remain responsible for their server settings, permissions, announcements, role decisions, invite reward arrangements and giveaway arrangements.
 
 Nothing in these Terms excludes liability or consumer rights that cannot legally be excluded.
 
