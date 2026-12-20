@@ -21,7 +21,7 @@ The Bot provides server-management and community features, including:
 - Server statistics.
 - Automatic Booster role management.
 - Booster announcements and audits.
-- Invite tracking and invite reward management.
+- Invite tracking and inviter role management.
 - Contributor recognition.
 - Hourly operational status messages.
 
@@ -91,13 +91,13 @@ Booster audits do not necessarily provide a complete historical record of every 
 
 These functions depend on Discord events, permissions, the Bot's availability and accurate membership information.
 
-### 2.7 Invite Tracking and Rewards
+### 2.7 Invite Tracking and Role Allocation 
 
 SailorMars may read messages posted by a configured invite-tracking Bot in a designated server channel.
 
 The information may include inviter Discord user IDs and invite counts.
 
-When the configured invite threshold is reached, SailorMars may assign the corresponding invite reward role to the eligible member.
+When the configured invite threshold is reached, SailorMars may assign the corresponding invite role to the eligible member.
 
 Authorised staff may use invite audit functionality to review historical invite-tracking messages, identify eligible members and assign missing reward roles.
 
